@@ -1,0 +1,49 @@
+body{
+    margin:0px;
+    padding: 0px;
+}
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.801);
+    margin-bottom: 40px;
+}
+.logoimg{
+    display:block;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.menu{
+    display:flex;
+    list-style-type: none;
+}
+.menu-li{margin-left:10px;
+}
+.menu-li a{
+    color:aliceblue;
+    text-decoration: none;
+}
+h1{color:aliceblue;
+}
+.logomain{
+    display:flexbox;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.box{
+    margin:auto;
+    text-align: center;
+    border: 2px solid indianred;
+    margin: 10px;
+}
+.footer{
+    background-color: rgba(0, 0, 0, 0.801);
+
+}
+.paragraph{
+    color: aliceblue;
+    padding: 4px;
+}
